@@ -21,9 +21,14 @@ Code-mixing and script-mixing are prevalent across online social networks and mu
 
 If you find this code useful, please consider giving a star and citation:
 ```bibtex
-@article{sengupta2024paradox,
-  title={Persona-aware Generative Model for Code-mixed Language},
-  author={Sengupta, Ayan and Akhtar, Md. Shad and Chakraborty, Tanmoy},
-  year={2024}
+@article{
+sengupta2024personaaware,
+title={Persona-aware Generative Model for Code-mixed Language},
+author={Ayan Sengupta and Md Shad Akhtar and Tanmoy Chakraborty},
+journal={Transactions on Machine Learning Research},
+issn={2835-8856},
+year={2024},
+url={https://openreview.net/forum?id=fzP4qIiVIh},
+note={}
 }
 ```
